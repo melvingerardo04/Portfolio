@@ -1,0 +1,128 @@
+{
+    "profile": {
+        "name": "Melvin Gerardo",
+        "headline": "Full-Stack Web Developer",
+        "tagline": "I build practical, data-driven web applications with Laravel, Vue.js and Docker.",
+        "about": "I'm a full-stack developer who enjoys turning real-world problems into clean, maintainable web applications. Most of my work lives in the Laravel + Vue.js ecosystem, backed by MySQL and shipped with Docker, from internal tools like an IP address management system to public-facing apps like a geolocation-powered travel guide for the Philippines.\n\nOutside of web apps I like experimenting with Python: building classic games with Pygame and automating workflows with GitHub Actions. I care about readable code, sensible architecture and interfaces that are simple to use.",
+        "location": "Philippines",
+        "email": null,
+        "github_url": "https://github.com/melvingerardo04",
+        "linkedin_url": null,
+        "avatar_url": "https://avatars.githubusercontent.com/u/44024475?v=4",
+        "resume_url": null,
+        "open_to_work": true
+    },
+    "projects": [
+        {
+            "title": "WIAMS",
+            "description": "A web-based IP Address Management System for tracking, assigning and auditing IP addresses across a network, replacing error-prone spreadsheets with a single source of truth.",
+            "highlights": [
+                "Laravel REST backend with a reactive Vue.js admin interface",
+                "Containerised development environment with Docker + WSL",
+                "MySQL schema designed for subnets, allocations and history"
+            ],
+            "tech": ["Laravel", "PHP", "Vue.js", "MySQL", "Docker"],
+            "repo_url": "https://github.com/melvingerardo04/WIAMS",
+            "live_url": null,
+            "year": 2025,
+            "featured": true
+        },
+        {
+            "title": "Tuklas Pinas",
+            "description": "A tourist application with an intelligent itinerary guide that uses geolocation to help travelers discover and plan trips around the Philippines.",
+            "highlights": [
+                "Geolocation-based recommendations of nearby destinations",
+                "Smart itinerary builder for planning multi-stop trips",
+                "Laravel backend with Blade + Vue.js components"
+            ],
+            "tech": ["Laravel", "PHP", "Vue.js", "Blade", "Less", "Geolocation API"],
+            "repo_url": "https://github.com/melvingerardo04/TuklasPinas",
+            "live_url": "https://tuklas-pinas.vercel.app",
+            "year": 2023,
+            "featured": true
+        },
+        {
+            "title": "SCIT Website",
+            "description": "A responsive, multi-page website built with modern front-end tooling and deployed on Vercel.",
+            "highlights": [
+                "Responsive layout styled with SCSS",
+                "Interactive UI written in vanilla JavaScript",
+                "Continuous deployment on Vercel"
+            ],
+            "tech": ["HTML", "SCSS", "JavaScript", "Vercel"],
+            "repo_url": "https://github.com/melvingerardo04/scit",
+            "live_url": "https://scit-psi.vercel.app",
+            "year": 2024,
+            "featured": true
+        },
+        {
+            "title": "Python Games Collection",
+            "description": "A collection of classic games built with Pygame, featuring Tetris, Snake and Checkers, for a fun and nostalgic gaming experience.",
+            "highlights": [
+                "Tetris with line clearing and scoring",
+                "Snake with growth and collision detection",
+                "Two-player Checkers on an 8×8 board"
+            ],
+            "tech": ["Python", "Pygame"],
+            "repo_url": "https://github.com/melvingerardo04/PythonGame",
+            "live_url": null,
+            "year": 2024,
+            "featured": false
+        },
+        {
+            "title": "Podcast Generator",
+            "description": "A custom GitHub Action that turns a YAML file into a podcast RSS feed, automatically regenerated on every push.",
+            "highlights": [
+                "Python script that converts YAML to a podcast XML feed",
+                "Packaged as a Docker-based GitHub Action"
+            ],
+            "tech": ["Python", "Docker", "GitHub Actions"],
+            "repo_url": "https://github.com/melvingerardo04/podcast-generator",
+            "live_url": null,
+            "year": 2024,
+            "featured": false
+        },
+        {
+            "title": "ThemesMotifs",
+            "description": "A Laravel web application built with Blade templates and Vue.js components.",
+            "highlights": [],
+            "tech": ["Laravel", "PHP", "Blade", "Vue.js"],
+            "repo_url": "https://github.com/melvingerardo04/ThemesMotifs",
+            "live_url": null,
+            "year": 2023,
+            "featured": false
+        }
+    ],
+    "skills": [
+        { "category": "Backend", "items": ["PHP", "Laravel", "REST APIs", "Python"] },
+        { "category": "Frontend", "items": ["Vue.js", "JavaScript", "HTML5", "CSS / SCSS / Less", "Blade"] },
+        { "category": "Database", "items": ["MySQL", "Eloquent ORM", "Database Design"] },
+        { "category": "DevOps & Tools", "items": ["Docker", "Git & GitHub", "GitHub Actions", "Linux / WSL", "Vercel"] }
+    ],
+    "experiences": [
+        {
+            "type": "work",
+            "role": "Full-Stack Developer",
+            "organization": "Your Company",
+            "location": "Philippines",
+            "start_date": "2023-06-01",
+            "end_date": null,
+            "description": "Building and maintaining web applications using Laravel, Vue.js and MySQL in Dockerised environments.",
+            "highlights": [
+                "Developed internal systems such as an IP address management platform",
+                "Containerised multiple projects with Docker for consistent dev environments",
+                "Collaborated with stakeholders to turn requirements into features"
+            ]
+        },
+        {
+            "type": "education",
+            "role": "BS Information Technology",
+            "organization": "Your University",
+            "location": "Philippines",
+            "start_date": "2019-06-01",
+            "end_date": "2023-05-31",
+            "description": "Capstone: Tuklas Pinas, a geolocation-powered tourist itinerary guide for the Philippines.",
+            "highlights": []
+        }
+    ]
+}
