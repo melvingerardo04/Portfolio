@@ -3,7 +3,7 @@
         "name": "Melvin Gerardo",
         "headline": "Full-Stack Web Developer",
         "tagline": "I build practical, data-driven web applications with Laravel, Vue.js and Docker.",
-        "about": "I'm a full-stack developer who enjoys turning real-world problems into clean, maintainable web applications. Most of my work lives in the Laravel + Vue.js ecosystem, backed by MySQL and shipped with Docker, from internal tools like an IP address management system to public-facing apps like a geolocation-powered travel guide for the Philippines.\n\nOutside of web apps I like experimenting with Python: building classic games with Pygame and automating workflows with GitHub Actions. I care about readable code, sensible architecture and interfaces that are simple to use.",
+        "about": "I'm a full-stack developer who enjoys turning real-world problems into clean, maintainable web applications. Most of my work lives in the Laravel + Vue.js ecosystem, backed by MySQL and shipped with Docker, from internal tools like an IP address management system to public-facing websites like a geolocation-powered travel guide for the Philippines.\n\nOutside of web apps I like experimenting with Python: building classic games with Pygame and automating workflows with GitHub Actions. I care about readable code, sensible architecture and interfaces that are simple to use.",
         "location": "Philippines",
         "email": null,
         "github_url": "https://github.com/melvingerardo04",
@@ -29,7 +29,7 @@
         },
         {
             "title": "Tuklas Pinas",
-            "description": "A tourist application with an intelligent itinerary guide that uses geolocation to help travelers discover and plan trips around the Philippines.",
+            "description": "A tourist website with an intelligent itinerary guide that uses geolocation to help travelers discover and plan trips around the Philippines.",
             "highlights": [
                 "Geolocation-based recommendations of nearby destinations",
                 "Smart itinerary builder for planning multi-stop trips",
