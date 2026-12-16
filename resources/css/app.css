@@ -229,9 +229,9 @@ button { font: inherit; cursor: pointer; }
 .project__highlights { margin-top: 1rem; display: grid; gap: .4rem; }
 .project__highlights li { display: flex; gap: .5rem; align-items: flex-start; font-size: .87rem; color: var(--text-muted); }
 .project__highlights svg { color: var(--success); flex-shrink: 0; margin-top: .3rem; }
-.project__footer { margin-top: auto; padding-top: 1.25rem; display: flex; justify-content: space-between; align-items: flex-end; gap: 1rem; }
-.project__cta { display: inline-flex; align-items: center; gap: .3rem; font-size: .85rem; font-weight: 600; color: var(--accent); white-space: nowrap; }
-.project__cta:hover { gap: .5rem; }
+.project__footer { margin-top: auto; padding-top: 1.25rem; display: flex; flex-direction: column; gap: 1rem; }
+.project__actions { display: flex; flex-wrap: wrap; gap: .6rem; padding-top: 1rem; border-top: 1px solid var(--border); }
+.project__actions .btn { flex: 1 1 auto; justify-content: center; white-space: nowrap; }
 
 .grid-move, .grid-enter-active, .grid-leave-active { transition: all .4s cubic-bezier(.2,.7,.2,1); }
 .grid-enter-from, .grid-leave-to { opacity: 0; transform: scale(.96); }

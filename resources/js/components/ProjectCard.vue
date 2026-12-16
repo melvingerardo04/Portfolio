@@ -34,9 +34,26 @@ defineProps({ project: { type: Object, required: true } });
             <ul class="tags">
                 <li v-for="t in project.tech" :key="t" class="tag">{{ t }}</li>
             </ul>
-            <a v-if="project.live_url" :href="project.live_url" target="_blank" rel="noopener" class="project__cta">
-                Live demo <AppIcon name="arrowRight" :size="14" />
-            </a>
+            <div v-if="project.live_url || project.repo_url" class="project__actions">
+                <a
+                    v-if="project.live_url"
+                    :href="project.live_url"
+                    target="_blank"
+                    rel="noopener"
+                    class="btn btn--primary btn--sm"
+                >
+                    <AppIcon name="external" :size="14" /> Live Demo
+                </a>
+                <a
+                    v-if="project.repo_url"
+                    :href="project.repo_url"
+                    target="_blank"
+                    rel="noopener"
+                    class="btn btn--ghost btn--sm"
+                >
+                    <AppIcon name="github" :size="14" /> Source Code
+                </a>
+            </div>
         </footer>
     </article>
 </template>
