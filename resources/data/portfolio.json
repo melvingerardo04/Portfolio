@@ -14,20 +14,6 @@
     },
     "projects": [
         {
-            "title": "WIAMS",
-            "description": "A web-based IP Address Management System for tracking, assigning and auditing IP addresses across a network, replacing error-prone spreadsheets with a single source of truth.",
-            "highlights": [
-                "Laravel REST backend with a reactive Vue.js admin interface",
-                "Containerised development environment with Docker + WSL",
-                "MySQL schema designed for subnets, allocations and history"
-            ],
-            "tech": ["Laravel", "PHP", "Vue.js", "MySQL", "Docker"],
-            "repo_url": "https://github.com/melvingerardo04/WIAMS",
-            "live_url": null,
-            "year": 2025,
-            "featured": true
-        },
-        {
             "title": "Tuklas Pinas",
             "description": "A tourist website with an intelligent itinerary guide that uses geolocation to help travelers discover and plan trips around the Philippines.",
             "highlights": [
@@ -39,6 +25,20 @@
             "repo_url": "https://github.com/melvingerardo04/TuklasPinas",
             "live_url": "https://tuklas-pinas.vercel.app",
             "year": 2023,
+            "featured": true
+        },
+        {
+            "title": "Python Games Collection",
+            "description": "A collection of classic games built with Pygame, featuring Tetris, Snake and Checkers, for a fun and nostalgic gaming experience.",
+            "highlights": [
+                "Tetris with line clearing and scoring",
+                "Snake with growth and collision detection",
+                "Two-player Checkers on an 8×8 board"
+            ],
+            "tech": ["Python", "Pygame"],
+            "repo_url": "https://github.com/melvingerardo04/PythonGame",
+            "live_url": "https://melvingerardo04.github.io/PythonGame/",
+            "year": 2024,
             "featured": true
         },
         {
@@ -56,17 +56,17 @@
             "featured": true
         },
         {
-            "title": "Python Games Collection",
-            "description": "A collection of classic games built with Pygame, featuring Tetris, Snake and Checkers, for a fun and nostalgic gaming experience.",
+            "title": "WIAMS",
+            "description": "A web-based IP Address Management System for tracking, assigning and auditing IP addresses across a network, replacing error-prone spreadsheets with a single source of truth.",
             "highlights": [
-                "Tetris with line clearing and scoring",
-                "Snake with growth and collision detection",
-                "Two-player Checkers on an 8×8 board"
+                "Laravel REST backend with a reactive Vue.js admin interface",
+                "Containerised development environment with Docker + WSL",
+                "MySQL schema designed for subnets, allocations and history"
             ],
-            "tech": ["Python", "Pygame"],
-            "repo_url": "https://github.com/melvingerardo04/PythonGame",
-            "live_url": "https://melvingerardo04.github.io/PythonGame/",
-            "year": 2024,
+            "tech": ["Laravel", "PHP", "Vue.js", "MySQL", "Docker"],
+            "repo_url": "https://github.com/melvingerardo04/WIAMS",
+            "live_url": null,
+            "year": 2025,
             "featured": false
         },
         {
